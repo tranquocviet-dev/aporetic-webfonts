@@ -1,7 +1,7 @@
 /* Aporetic Sans */
 @font-face {
   font-family: "Aporetic Sans";
-  src: url("./aporetic-sans/TTF/aporetic-sans-normalregularupright.ttf") format("truetype");
+  src: url("./aporetic-sans/TTF/aporetic-sans-normalregularupright.woff2") format("truetype");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -9,7 +9,7 @@
 
 @font-face {
   font-family: "Aporetic Sans";
-  src: url("./aporetic-sans/TTF/aporetic-sans-normalregularitalic.ttf") format("truetype");
+  src: url("./aporetic-sans/TTF/aporetic-sans-normalregularitalic.woff2") format("truetype");
   font-weight: 400;
   font-style: italic;
   font-display: swap;
@@ -17,7 +17,7 @@
 
 @font-face {
   font-family: "Aporetic Sans";
-  src: url("./aporetic-sans/TTF/aporetic-sans-normalboldupright.ttf") format("truetype");
+  src: url("./aporetic-sans/TTF/aporetic-sans-normalboldupright.woff2") format("truetype");
   font-weight: 700;
   font-style: normal;
   font-display: swap;
@@ -25,7 +25,7 @@
 
 @font-face {
   font-family: "Aporetic Sans";
-  src: url("./aporetic-sans/TTF/aporetic-sans-normalbolditalic.ttf") format("truetype");
+  src: url("./aporetic-sans/TTF/aporetic-sans-normalbolditalic.woff2") format("truetype");
   font-weight: 700;
   font-style: italic;
   font-display: swap;
@@ -34,7 +34,7 @@
 /* Aporetic Serif */
 @font-face {
   font-family: "Aporetic Serif";
-  src: url("./aporetic-serif/TTF/aporetic-serif-normalregularupright.ttf") format("truetype");
+  src: url("./aporetic-serif/TTF/aporetic-serif-normalregularupright.woff2") format("truetype");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -42,7 +42,7 @@
 
 @font-face {
   font-family: "Aporetic Serif";
-  src: url("./aporetic-serif/TTF/aporetic-serif-normalregularitalic.ttf") format("truetype");
+  src: url("./aporetic-serif/TTF/aporetic-serif-normalregularitalic.woff2") format("truetype");
   font-weight: 400;
   font-style: italic;
   font-display: swap;
@@ -50,7 +50,7 @@
 
 @font-face {
   font-family: "Aporetic Serif";
-  src: url("./aporetic-serif/TTF/aporetic-serif-normalboldupright.ttf") format("truetype");
+  src: url("./aporetic-serif/TTF/aporetic-serif-normalboldupright.woff2") format("truetype");
   font-weight: 700;
   font-style: normal;
   font-display: swap;
@@ -58,7 +58,7 @@
 
 @font-face {
   font-family: "Aporetic Serif";
-  src: url("./aporetic-serif/TTF/aporetic-serif-normalbolditalic.ttf") format("truetype");
+  src: url("./aporetic-serif/TTF/aporetic-serif-normalbolditalic.woff2") format("truetype");
   font-weight: 700;
   font-style: italic;
   font-display: swap;
