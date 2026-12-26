@@ -9,6 +9,7 @@ All font files originate from the official [Aporetic](https://github.com/protesi
 Include the stylesheet in your HTML `<head>` (via GitHub Pages or jsDelivr), then apply the font families in CSS:
 
 ```css
+@import url("https://cdn.jsdelivr.com/gh/tranquocviet-dev/aporetic-webfonts@main/aporetic.css");
 body {
   font-family: "Aporetic Sans", sans-serif;
 }
@@ -16,3 +17,4 @@ body {
 h1, h2, h3 {
   font-family: "Aporetic Serif", serif;
 }
+```
